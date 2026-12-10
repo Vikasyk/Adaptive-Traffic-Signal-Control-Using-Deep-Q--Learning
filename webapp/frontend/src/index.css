@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a1020;
+  --color-panel: #0f1729;
+  --color-panel-2: #141e35;
+  --color-line: #22304d;
+  --color-muted: #8a9abb;
+  --color-accent: #22d3ee;
+  --color-trad: #e8742f;
+  --color-ann: #16a6bf;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-bg); color: #e8eefc; margin: 0; }
+.tabular { font-variant-numeric: tabular-nums; }
+.card { background: var(--color-panel); border: 1px solid var(--color-line); border-radius: 12px; }
+.label { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-muted); }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; border: 1px solid var(--color-line); background: var(--color-panel-2); color: #e8eefc; cursor: pointer; transition: background .15s, border-color .15s; }
+.btn:hover:not(:disabled) { border-color: #3a4d75; background: #1a2642; }
+.btn:disabled { opacity: .4; cursor: not-allowed; }
+.btn-primary { background: #0e7490; border-color: #0891b2; }
+.btn-primary:hover:not(:disabled) { background: #0891b2; border-color: #22d3ee; }
+.field { background: var(--color-panel-2); border: 1px solid var(--color-line); border-radius: 8px; padding: 6px 8px; font-size: 13px; color: #e8eefc; }
+.field:focus { outline: 2px solid #0891b2; outline-offset: 1px; }
+.prose-sm p { margin: 0 0 .6rem; line-height: 1.6; color: #c4cfe6; font-size: 14px; }
+.prose-sm h3 { font-size: 15px; font-weight: 600; margin: 1rem 0 .4rem; color: #fff; }
+.prose-sm ul { margin: 0 0 .6rem 1.1rem; list-style: disc; color: #c4cfe6; font-size: 14px; line-height: 1.6; }
