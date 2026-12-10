@@ -1,0 +1,504 @@
+﻿[18:42:06] INFO     Creating new model for the Agent                model.py:89
+[18:42:18] INFO     Episode 1 of 100                                main.py:108
+[18:42:39] INFO             Epsilon: 1.0                            main.py:145
+           INFO             Reward: -21037.0                        main.py:146
+           INFO             Cumulative wait: 32299                  main.py:147
+           INFO             Avg queue: 6.0                          main.py:148
+           INFO     Episode 2 of 100                                main.py:108
+[18:43:22] INFO             Epsilon: 0.99                           main.py:145
+           INFO             Reward: -24929.0                        main.py:146
+           INFO             Cumulative wait: 38110                  main.py:147
+           INFO             Avg queue: 7.1                          main.py:148
+           INFO     Episode 3 of 100                                main.py:108
+[18:44:05] INFO             Epsilon: 0.98                           main.py:145
+           INFO             Reward: -20975.0                        main.py:146
+           INFO             Cumulative wait: 33566                  main.py:147
+           INFO             Avg queue: 6.2                          main.py:148
+           INFO     Episode 4 of 100                                main.py:108
+[18:44:47] INFO             Epsilon: 0.97                           main.py:145
+           INFO             Reward: -20146.0                        main.py:146
+           INFO             Cumulative wait: 30462                  main.py:147
+           INFO             Avg queue: 5.6                          main.py:148
+           INFO     Episode 5 of 100                                main.py:108
+[18:45:26] INFO             Epsilon: 0.96                           main.py:145
+           INFO             Reward: -37424.0                        main.py:146
+           INFO             Cumulative wait: 51124                  main.py:147
+           INFO             Avg queue: 9.5                          main.py:148
+           INFO     Episode 6 of 100                                main.py:108
+[18:46:08] INFO             Epsilon: 0.95                           main.py:145
+           INFO             Reward: -21859.0                        main.py:146
+           INFO             Cumulative wait: 33135                  main.py:147
+           INFO             Avg queue: 6.1                          main.py:148
+           INFO     Episode 7 of 100                                main.py:108
+[18:46:45] INFO             Epsilon: 0.94                           main.py:145
+           INFO             Reward: -25471.0                        main.py:146
+           INFO             Cumulative wait: 37767                  main.py:147
+           INFO             Avg queue: 7.0                          main.py:148
+           INFO     Episode 8 of 100                                main.py:108
+[18:47:24] INFO             Epsilon: 0.93                           main.py:145
+           INFO             Reward: -21023.0                        main.py:146
+           INFO             Cumulative wait: 32282                  main.py:147
+           INFO             Avg queue: 6.0                          main.py:148
+           INFO     Episode 9 of 100                                main.py:108
+[18:48:04] INFO             Epsilon: 0.92                           main.py:145
+           INFO             Reward: -18352.0                        main.py:146
+           INFO             Cumulative wait: 28418                  main.py:147
+           INFO             Avg queue: 5.3                          main.py:148
+           INFO     Episode 10 of 100                               main.py:108
+[18:48:44] INFO             Epsilon: 0.91                           main.py:145
+           INFO             Reward: -20037.0                        main.py:146
+           INFO             Cumulative wait: 30612                  main.py:147
+           INFO             Avg queue: 5.7                          main.py:148
+           INFO     Episode 11 of 100                               main.py:108
+[18:49:22] INFO             Epsilon: 0.9                            main.py:145
+           INFO             Reward: -24781.0                        main.py:146
+           INFO             Cumulative wait: 38175                  main.py:147
+           INFO             Avg queue: 7.1                          main.py:148
+           INFO     Episode 12 of 100                               main.py:108
+[18:50:04] INFO             Epsilon: 0.89                           main.py:145
+           INFO             Reward: -19048.0                        main.py:146
+           INFO             Cumulative wait: 30172                  main.py:147
+           INFO             Avg queue: 5.6                          main.py:148
+           INFO     Episode 13 of 100                               main.py:108
+[18:50:44] INFO             Epsilon: 0.88                           main.py:145
+           INFO             Reward: -20219.0                        main.py:146
+           INFO             Cumulative wait: 32031                  main.py:147
+           INFO             Avg queue: 5.9                          main.py:148
+           INFO     Episode 14 of 100                               main.py:108
+[18:51:26] INFO             Epsilon: 0.87                           main.py:145
+           INFO             Reward: -26510.0                        main.py:146
+           INFO             Cumulative wait: 38162                  main.py:147
+           INFO             Avg queue: 7.1                          main.py:148
+           INFO     Episode 15 of 100                               main.py:108
+[18:52:07] INFO             Epsilon: 0.86                           main.py:145
+           INFO             Reward: -20012.0                        main.py:146
+           INFO             Cumulative wait: 30833                  main.py:147
+           INFO             Avg queue: 5.7                          main.py:148
+           INFO     Episode 16 of 100                               main.py:108
+[18:52:45] INFO             Epsilon: 0.85                           main.py:145
+           INFO             Reward: -20674.0                        main.py:146
+           INFO             Cumulative wait: 32054                  main.py:147
+           INFO             Avg queue: 5.9                          main.py:148
+           INFO     Episode 17 of 100                               main.py:108
+[18:53:19] INFO             Epsilon: 0.84                           main.py:145
+           INFO             Reward: -15765.0                        main.py:146
+           INFO             Cumulative wait: 25655                  main.py:147
+           INFO             Avg queue: 4.8                          main.py:148
+           INFO     Episode 18 of 100                               main.py:108
+[18:53:53] INFO             Epsilon: 0.83                           main.py:145
+           INFO             Reward: -20775.0                        main.py:146
+           INFO             Cumulative wait: 31408                  main.py:147
+           INFO             Avg queue: 5.8                          main.py:148
+           INFO     Episode 19 of 100                               main.py:108
+[18:54:26] INFO             Epsilon: 0.82                           main.py:145
+           INFO             Reward: -14283.0                        main.py:146
+           INFO             Cumulative wait: 23641                  main.py:147
+           INFO             Avg queue: 4.4                          main.py:148
+           INFO     Episode 20 of 100                               main.py:108
+[18:55:05] INFO             Epsilon: 0.81                           main.py:145
+           INFO             Reward: -20357.0                        main.py:146
+           INFO             Cumulative wait: 30268                  main.py:147
+           INFO             Avg queue: 5.6                          main.py:148
+           INFO     Episode 21 of 100                               main.py:108
+[18:55:41] INFO             Epsilon: 0.8                            main.py:145
+           INFO             Reward: -14178.0                        main.py:146
+           INFO             Cumulative wait: 23798                  main.py:147
+           INFO             Avg queue: 4.4                          main.py:148
+           INFO     Episode 22 of 100                               main.py:108
+[18:56:50] INFO             Epsilon: 0.79                           main.py:145
+           INFO             Reward: -18287.0                        main.py:146
+           INFO             Cumulative wait: 29087                  main.py:147
+           INFO             Avg queue: 5.4                          main.py:148
+           INFO     Episode 23 of 100                               main.py:108
+[18:57:36] INFO             Epsilon: 0.78                           main.py:145
+           INFO             Reward: -17964.0                        main.py:146
+           INFO             Cumulative wait: 28300                  main.py:147
+           INFO             Avg queue: 5.2                          main.py:148
+           INFO     Episode 24 of 100                               main.py:108
+[18:58:18] INFO             Epsilon: 0.77                           main.py:145
+           INFO             Reward: -14714.0                        main.py:146
+           INFO             Cumulative wait: 24195                  main.py:147
+           INFO             Avg queue: 4.5                          main.py:148
+           INFO     Episode 25 of 100                               main.py:108
+[18:59:09] INFO             Epsilon: 0.76                           main.py:145
+           INFO             Reward: -14308.0                        main.py:146
+           INFO             Cumulative wait: 24570                  main.py:147
+           INFO             Avg queue: 4.5                          main.py:148
+           INFO     Episode 26 of 100                               main.py:108
+[18:59:50] INFO             Epsilon: 0.75                           main.py:145
+           INFO             Reward: -14064.0                        main.py:146
+           INFO             Cumulative wait: 24286                  main.py:147
+           INFO             Avg queue: 4.5                          main.py:148
+           INFO     Episode 27 of 100                               main.py:108
+[19:00:36] INFO             Epsilon: 0.74                           main.py:145
+           INFO             Reward: -13237.0                        main.py:146
+           INFO             Cumulative wait: 23393                  main.py:147
+           INFO             Avg queue: 4.3                          main.py:148
+           INFO     Episode 28 of 100                               main.py:108
+[19:01:17] INFO             Epsilon: 0.73                           main.py:145
+           INFO             Reward: -15167.0                        main.py:146
+           INFO             Cumulative wait: 24815                  main.py:147
+           INFO             Avg queue: 4.6                          main.py:148
+           INFO     Episode 29 of 100                               main.py:108
+[19:01:57] INFO             Epsilon: 0.72                           main.py:145
+           INFO             Reward: -13019.0                        main.py:146
+           INFO             Cumulative wait: 22657                  main.py:147
+           INFO             Avg queue: 4.2                          main.py:148
+           INFO     Episode 30 of 100                               main.py:108
+[19:02:38] INFO             Epsilon: 0.71                           main.py:145
+           INFO             Reward: -13608.0                        main.py:146
+           INFO             Cumulative wait: 23238                  main.py:147
+           INFO             Avg queue: 4.3                          main.py:148
+           INFO     Episode 31 of 100                               main.py:108
+[19:03:19] INFO             Epsilon: 0.7                            main.py:145
+           INFO             Reward: -15213.0                        main.py:146
+           INFO             Cumulative wait: 25568                  main.py:147
+           INFO             Avg queue: 4.7                          main.py:148
+           INFO     Episode 32 of 100                               main.py:108
+[19:04:01] INFO             Epsilon: 0.69                           main.py:145
+           INFO             Reward: -15175.0                        main.py:146
+           INFO             Cumulative wait: 25593                  main.py:147
+           INFO             Avg queue: 4.7                          main.py:148
+           INFO     Episode 33 of 100                               main.py:108
+[19:04:40] INFO             Epsilon: 0.68                           main.py:145
+           INFO             Reward: -12823.0                        main.py:146
+           INFO             Cumulative wait: 22437                  main.py:147
+           INFO             Avg queue: 4.2                          main.py:148
+           INFO     Episode 34 of 100                               main.py:108
+[19:05:18] INFO             Epsilon: 0.67                           main.py:145
+           INFO             Reward: -15009.0                        main.py:146
+           INFO             Cumulative wait: 24928                  main.py:147
+           INFO             Avg queue: 4.6                          main.py:148
+           INFO     Episode 35 of 100                               main.py:108
+[19:05:55] INFO             Epsilon: 0.66                           main.py:145
+           INFO             Reward: -14503.0                        main.py:146
+           INFO             Cumulative wait: 25371                  main.py:147
+           INFO             Avg queue: 4.7                          main.py:148
+           INFO     Episode 36 of 100                               main.py:108
+[19:06:36] INFO             Epsilon: 0.65                           main.py:145
+           INFO             Reward: -11635.0                        main.py:146
+           INFO             Cumulative wait: 21564                  main.py:147
+           INFO             Avg queue: 4.0                          main.py:148
+           INFO     Episode 37 of 100                               main.py:108
+[19:07:18] INFO             Epsilon: 0.64                           main.py:145
+           INFO             Reward: -11851.0                        main.py:146
+           INFO             Cumulative wait: 21997                  main.py:147
+           INFO             Avg queue: 4.1                          main.py:148
+           INFO     Episode 38 of 100                               main.py:108
+[19:08:03] INFO             Epsilon: 0.63                           main.py:145
+           INFO             Reward: -12392.0                        main.py:146
+           INFO             Cumulative wait: 21693                  main.py:147
+           INFO             Avg queue: 4.0                          main.py:148
+           INFO     Episode 39 of 100                               main.py:108
+[19:08:38] INFO             Epsilon: 0.62                           main.py:145
+           INFO             Reward: -11905.0                        main.py:146
+           INFO             Cumulative wait: 20977                  main.py:147
+           INFO             Avg queue: 3.9                          main.py:148
+           INFO     Episode 40 of 100                               main.py:108
+[19:09:07] INFO             Epsilon: 0.61                           main.py:145
+           INFO             Reward: -11235.0                        main.py:146
+           INFO             Cumulative wait: 22879                  main.py:147
+           INFO             Avg queue: 4.2                          main.py:148
+           INFO     Episode 41 of 100                               main.py:108
+[19:09:43] INFO             Epsilon: 0.6                            main.py:145
+           INFO             Reward: -9607.0                         main.py:146
+           INFO             Cumulative wait: 19412                  main.py:147
+           INFO             Avg queue: 3.6                          main.py:148
+           INFO     Episode 42 of 100                               main.py:108
+[19:10:27] INFO             Epsilon: 0.59                           main.py:145
+           INFO             Reward: -9962.0                         main.py:146
+           INFO             Cumulative wait: 18344                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 43 of 100                               main.py:108
+[19:11:08] INFO             Epsilon: 0.58                           main.py:145
+           INFO             Reward: -10491.0                        main.py:146
+           INFO             Cumulative wait: 18808                  main.py:147
+           INFO             Avg queue: 3.5                          main.py:148
+           INFO     Episode 44 of 100                               main.py:108
+[19:11:48] INFO             Epsilon: 0.57                           main.py:145
+           INFO             Reward: -10956.0                        main.py:146
+           INFO             Cumulative wait: 19905                  main.py:147
+           INFO             Avg queue: 3.7                          main.py:148
+           INFO     Episode 45 of 100                               main.py:108
+[19:12:29] INFO             Epsilon: 0.56                           main.py:145
+           INFO             Reward: -11106.0                        main.py:146
+           INFO             Cumulative wait: 21072                  main.py:147
+           INFO             Avg queue: 3.9                          main.py:148
+           INFO     Episode 46 of 100                               main.py:108
+[19:13:08] INFO             Epsilon: 0.55                           main.py:145
+           INFO             Reward: -11680.0                        main.py:146
+           INFO             Cumulative wait: 21747                  main.py:147
+           INFO             Avg queue: 4.0                          main.py:148
+           INFO     Episode 47 of 100                               main.py:108
+[19:13:40] INFO             Epsilon: 0.54                           main.py:145
+           INFO             Reward: -9925.0                         main.py:146
+           INFO             Cumulative wait: 18325                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 48 of 100                               main.py:108
+[19:14:16] INFO             Epsilon: 0.53                           main.py:145
+           INFO             Reward: -9960.0                         main.py:146
+           INFO             Cumulative wait: 19289                  main.py:147
+           INFO             Avg queue: 3.6                          main.py:148
+           INFO     Episode 49 of 100                               main.py:108
+[19:14:55] INFO             Epsilon: 0.52                           main.py:145
+           INFO             Reward: -9626.0                         main.py:146
+           INFO             Cumulative wait: 18947                  main.py:147
+           INFO             Avg queue: 3.5                          main.py:148
+           INFO     Episode 50 of 100                               main.py:108
+[19:15:35] INFO             Epsilon: 0.51                           main.py:145
+           INFO             Reward: -11218.0                        main.py:146
+           INFO             Cumulative wait: 21060                  main.py:147
+           INFO             Avg queue: 3.9                          main.py:148
+           INFO     Episode 51 of 100                               main.py:108
+[19:16:14] INFO             Epsilon: 0.5                            main.py:145
+           INFO             Reward: -10084.0                        main.py:146
+           INFO             Cumulative wait: 19911                  main.py:147
+           INFO             Avg queue: 3.7                          main.py:148
+           INFO     Episode 52 of 100                               main.py:108
+[19:16:53] INFO             Epsilon: 0.49                           main.py:145
+           INFO             Reward: -9206.0                         main.py:146
+           INFO             Cumulative wait: 18429                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 53 of 100                               main.py:108
+[19:17:32] INFO             Epsilon: 0.48                           main.py:145
+           INFO             Reward: -9985.0                         main.py:146
+           INFO             Cumulative wait: 19105                  main.py:147
+           INFO             Avg queue: 3.5                          main.py:148
+           INFO     Episode 54 of 100                               main.py:108
+[19:18:10] INFO             Epsilon: 0.47                           main.py:145
+           INFO             Reward: -8068.0                         main.py:146
+           INFO             Cumulative wait: 17130                  main.py:147
+           INFO             Avg queue: 3.2                          main.py:148
+           INFO     Episode 55 of 100                               main.py:108
+[19:18:48] INFO             Epsilon: 0.46                           main.py:145
+           INFO             Reward: -8154.0                         main.py:146
+           INFO             Cumulative wait: 17082                  main.py:147
+           INFO             Avg queue: 3.2                          main.py:148
+           INFO     Episode 56 of 100                               main.py:108
+[19:19:27] INFO             Epsilon: 0.45                           main.py:145
+           INFO             Reward: -9307.0                         main.py:146
+           INFO             Cumulative wait: 17617                  main.py:147
+           INFO             Avg queue: 3.3                          main.py:148
+           INFO     Episode 57 of 100                               main.py:108
+[19:20:05] INFO             Epsilon: 0.44                           main.py:145
+           INFO             Reward: -8517.0                         main.py:146
+           INFO             Cumulative wait: 17227                  main.py:147
+           INFO             Avg queue: 3.2                          main.py:148
+           INFO     Episode 58 of 100                               main.py:108
+[19:20:44] INFO             Epsilon: 0.43                           main.py:145
+           INFO             Reward: -9350.0                         main.py:146
+           INFO             Cumulative wait: 18812                  main.py:147
+           INFO             Avg queue: 3.5                          main.py:148
+           INFO     Episode 59 of 100                               main.py:108
+[19:21:22] INFO             Epsilon: 0.42                           main.py:145
+           INFO             Reward: -9791.0                         main.py:146
+           INFO             Cumulative wait: 18878                  main.py:147
+           INFO             Avg queue: 3.5                          main.py:148
+           INFO     Episode 60 of 100                               main.py:108
+[19:21:57] INFO             Epsilon: 0.41                           main.py:145
+           INFO             Reward: -9218.0                         main.py:146
+           INFO             Cumulative wait: 18567                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 61 of 100                               main.py:108
+[19:22:36] INFO             Epsilon: 0.4                            main.py:145
+           INFO             Reward: -8583.0                         main.py:146
+           INFO             Cumulative wait: 16980                  main.py:147
+           INFO             Avg queue: 3.1                          main.py:148
+           INFO     Episode 62 of 100                               main.py:108
+[19:23:15] INFO             Epsilon: 0.39                           main.py:145
+           INFO             Reward: -9424.0                         main.py:146
+           INFO             Cumulative wait: 17968                  main.py:147
+           INFO             Avg queue: 3.3                          main.py:148
+           INFO     Episode 63 of 100                               main.py:108
+[19:23:53] INFO             Epsilon: 0.38                           main.py:145
+           INFO             Reward: -8513.0                         main.py:146
+           INFO             Cumulative wait: 16618                  main.py:147
+           INFO             Avg queue: 3.1                          main.py:148
+           INFO     Episode 64 of 100                               main.py:108
+[19:24:28] INFO             Epsilon: 0.37                           main.py:145
+           INFO             Reward: -8228.0                         main.py:146
+           INFO             Cumulative wait: 17154                  main.py:147
+           INFO             Avg queue: 3.2                          main.py:148
+           INFO     Episode 65 of 100                               main.py:108
+[19:25:05] INFO             Epsilon: 0.36                           main.py:145
+           INFO             Reward: -9143.0                         main.py:146
+           INFO             Cumulative wait: 18262                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 66 of 100                               main.py:108
+[19:25:45] INFO             Epsilon: 0.35                           main.py:145
+           INFO             Reward: -8372.0                         main.py:146
+           INFO             Cumulative wait: 17587                  main.py:147
+           INFO             Avg queue: 3.3                          main.py:148
+           INFO     Episode 67 of 100                               main.py:108
+[19:26:24] INFO             Epsilon: 0.34                           main.py:145
+           INFO             Reward: -9122.0                         main.py:146
+           INFO             Cumulative wait: 17923                  main.py:147
+           INFO             Avg queue: 3.3                          main.py:148
+           INFO     Episode 68 of 100                               main.py:108
+[19:27:04] INFO             Epsilon: 0.33                           main.py:145
+           INFO             Reward: -7174.0                         main.py:146
+           INFO             Cumulative wait: 15970                  main.py:147
+           INFO             Avg queue: 3.0                          main.py:148
+           INFO     Episode 69 of 100                               main.py:108
+[19:27:42] INFO             Epsilon: 0.32                           main.py:145
+           INFO             Reward: -7370.0                         main.py:146
+           INFO             Cumulative wait: 14881                  main.py:147
+           INFO             Avg queue: 2.8                          main.py:148
+           INFO     Episode 70 of 100                               main.py:108
+[19:28:21] INFO             Epsilon: 0.31                           main.py:145
+           INFO             Reward: -7858.0                         main.py:146
+           INFO             Cumulative wait: 16071                  main.py:147
+           INFO             Avg queue: 3.0                          main.py:148
+           INFO     Episode 71 of 100                               main.py:108
+[19:29:00] INFO             Epsilon: 0.3                            main.py:145
+           INFO             Reward: -7213.0                         main.py:146
+           INFO             Cumulative wait: 16275                  main.py:147
+           INFO             Avg queue: 3.0                          main.py:148
+           INFO     Episode 72 of 100                               main.py:108
+[19:29:39] INFO             Epsilon: 0.29                           main.py:145
+           INFO             Reward: -8739.0                         main.py:146
+           INFO             Cumulative wait: 17989                  main.py:147
+           INFO             Avg queue: 3.3                          main.py:148
+           INFO     Episode 73 of 100                               main.py:108
+[19:30:19] INFO             Epsilon: 0.28                           main.py:145
+           INFO             Reward: -7589.0                         main.py:146
+           INFO             Cumulative wait: 15543                  main.py:147
+           INFO             Avg queue: 2.9                          main.py:148
+           INFO     Episode 74 of 100                               main.py:108
+[19:30:59] INFO             Epsilon: 0.27                           main.py:145
+           INFO             Reward: -6848.0                         main.py:146
+           INFO             Cumulative wait: 14630                  main.py:147
+           INFO             Avg queue: 2.7                          main.py:148
+           INFO     Episode 75 of 100                               main.py:108
+[19:31:39] INFO             Epsilon: 0.26                           main.py:145
+           INFO             Reward: -5750.0                         main.py:146
+           INFO             Cumulative wait: 13521                  main.py:147
+           INFO             Avg queue: 2.5                          main.py:148
+           INFO     Episode 76 of 100                               main.py:108
+[19:32:19] INFO             Epsilon: 0.25                           main.py:145
+           INFO             Reward: -8302.0                         main.py:146
+           INFO             Cumulative wait: 16723                  main.py:147
+           INFO             Avg queue: 3.1                          main.py:148
+           INFO     Episode 77 of 100                               main.py:108
+[19:33:00] INFO             Epsilon: 0.24                           main.py:145
+           INFO             Reward: -7889.0                         main.py:146
+           INFO             Cumulative wait: 18200                  main.py:147
+           INFO             Avg queue: 3.4                          main.py:148
+           INFO     Episode 78 of 100                               main.py:108
+[19:33:40] INFO             Epsilon: 0.23                           main.py:145
+           INFO             Reward: -6506.0                         main.py:146
+           INFO             Cumulative wait: 14745                  main.py:147
+           INFO             Avg queue: 2.7                          main.py:148
+           INFO     Episode 79 of 100                               main.py:108
+[19:34:19] INFO             Epsilon: 0.22                           main.py:145
+           INFO             Reward: -8152.0                         main.py:146
+           INFO             Cumulative wait: 16506                  main.py:147
+           INFO             Avg queue: 3.1                          main.py:148
+           INFO     Episode 80 of 100                               main.py:108
+[19:34:53] INFO             Epsilon: 0.21                           main.py:145
+           INFO             Reward: -6271.0                         main.py:146
+           INFO             Cumulative wait: 14969                  main.py:147
+           INFO             Avg queue: 2.8                          main.py:148
+           INFO     Episode 81 of 100                               main.py:108
+[19:35:20] INFO             Epsilon: 0.2                            main.py:145
+           INFO             Reward: -5967.0                         main.py:146
+           INFO             Cumulative wait: 13823                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Episode 82 of 100                               main.py:108
+[19:35:43] INFO             Epsilon: 0.19                           main.py:145
+           INFO             Reward: -6607.0                         main.py:146
+           INFO             Cumulative wait: 14892                  main.py:147
+           INFO             Avg queue: 2.8                          main.py:148
+           INFO     Episode 83 of 100                               main.py:108
+[19:36:05] INFO             Epsilon: 0.18                           main.py:145
+           INFO             Reward: -6539.0                         main.py:146
+           INFO             Cumulative wait: 13723                  main.py:147
+           INFO             Avg queue: 2.5                          main.py:148
+           INFO     Episode 84 of 100                               main.py:108
+[19:36:27] INFO             Epsilon: 0.17                           main.py:145
+           INFO             Reward: -5790.0                         main.py:146
+           INFO             Cumulative wait: 14410                  main.py:147
+           INFO             Avg queue: 2.7                          main.py:148
+           INFO     Episode 85 of 100                               main.py:108
+[19:36:47] INFO             Epsilon: 0.16                           main.py:145
+           INFO             Reward: -6156.0                         main.py:146
+           INFO             Cumulative wait: 14184                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Episode 86 of 100                               main.py:108
+[19:37:10] INFO             Epsilon: 0.15                           main.py:145
+           INFO             Reward: -6044.0                         main.py:146
+           INFO             Cumulative wait: 14091                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Episode 87 of 100                               main.py:108
+[19:37:29] INFO             Epsilon: 0.14                           main.py:145
+           INFO             Reward: -5896.0                         main.py:146
+           INFO             Cumulative wait: 13827                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Episode 88 of 100                               main.py:108
+[19:37:51] INFO             Epsilon: 0.13                           main.py:145
+           INFO             Reward: -5875.0                         main.py:146
+           INFO             Cumulative wait: 13528                  main.py:147
+           INFO             Avg queue: 2.5                          main.py:148
+           INFO     Episode 89 of 100                               main.py:108
+[19:38:14] INFO             Epsilon: 0.12                           main.py:145
+           INFO             Reward: -6285.0                         main.py:146
+           INFO             Cumulative wait: 14370                  main.py:147
+           INFO             Avg queue: 2.7                          main.py:148
+           INFO     Episode 90 of 100                               main.py:108
+[19:38:35] INFO             Epsilon: 0.11                           main.py:145
+           INFO             Reward: -5242.0                         main.py:146
+           INFO             Cumulative wait: 12601                  main.py:147
+           INFO             Avg queue: 2.3                          main.py:148
+           INFO     Episode 91 of 100                               main.py:108
+[19:38:55] INFO             Epsilon: 0.1                            main.py:145
+           INFO             Reward: -5554.0                         main.py:146
+           INFO             Cumulative wait: 13102                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 92 of 100                               main.py:108
+[19:39:16] INFO             Epsilon: 0.09                           main.py:145
+           INFO             Reward: -5044.0                         main.py:146
+           INFO             Cumulative wait: 12896                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 93 of 100                               main.py:108
+[19:39:38] INFO             Epsilon: 0.08                           main.py:145
+           INFO             Reward: -5542.0                         main.py:146
+           INFO             Cumulative wait: 14146                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Episode 94 of 100                               main.py:108
+[19:39:59] INFO             Epsilon: 0.07                           main.py:145
+           INFO             Reward: -5170.0                         main.py:146
+           INFO             Cumulative wait: 13083                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 95 of 100                               main.py:108
+[19:40:22] INFO             Epsilon: 0.06                           main.py:145
+           INFO             Reward: -5807.0                         main.py:146
+           INFO             Cumulative wait: 12810                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 96 of 100                               main.py:108
+[19:40:45] INFO             Epsilon: 0.05                           main.py:145
+           INFO             Reward: -4749.0                         main.py:146
+           INFO             Cumulative wait: 12765                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 97 of 100                               main.py:108
+[19:41:06] INFO             Epsilon: 0.04                           main.py:145
+           INFO             Reward: -5045.0                         main.py:146
+           INFO             Cumulative wait: 12997                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 98 of 100                               main.py:108
+[19:41:27] INFO             Epsilon: 0.03                           main.py:145
+           INFO             Reward: -5745.0                         main.py:146
+           INFO             Cumulative wait: 13306                  main.py:147
+           INFO             Avg queue: 2.5                          main.py:148
+           INFO     Episode 99 of 100                               main.py:108
+[19:41:48] INFO             Epsilon: 0.02                           main.py:145
+           INFO             Reward: -5089.0                         main.py:146
+           INFO             Cumulative wait: 13042                  main.py:147
+           INFO             Avg queue: 2.4                          main.py:148
+           INFO     Episode 100 of 100                              main.py:108
+[19:42:11] INFO             Epsilon: 0.01                           main.py:145
+           INFO             Reward: -5132.0                         main.py:146
+           INFO             Cumulative wait: 14057                  main.py:147
+           INFO             Avg queue: 2.6                          main.py:148
+           INFO     Start time: 2026-12-08 18:42:18.249143          main.py:153
+           INFO     End time: 2026-12-08 19:42:11.144008            main.py:154
+           INFO     Session info saved at: model\run-01             main.py:155
