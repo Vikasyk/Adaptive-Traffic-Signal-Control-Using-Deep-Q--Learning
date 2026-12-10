@@ -1,0 +1,57 @@
+{
+  "saturation": {
+    "saturation_flow_veh_h_lane": 1720.0,
+    "startup_lost_time_s": 3.720930232558139,
+    "still_queued": 84
+  },
+  "webster": {
+    "600": {
+      "peak_flow_veh_h": 892.16,
+      "y_through": 0.037821705426356586,
+      "y_left": 0.016209302325581394,
+      "Y": 0.10806201550387595,
+      "lost_time_per_cycle_s": 22.883720930232556,
+      "cycle_s": 44.09003997914132,
+      "greens_s": [
+        9,
+        5,
+        9,
+        5
+      ]
+    },
+    "1000": {
+      "peak_flow_veh_h": 1538.2,
+      "y_through": 0.0652095445736434,
+      "y_left": 0.027946947674418604,
+      "Y": 0.18631298449612402,
+      "lost_time_per_cycle_s": 22.883720930232556,
+      "cycle_s": 48.3301080710947,
+      "greens_s": [
+        11,
+        6,
+        11,
+        6
+      ]
+    },
+    "1500": {
+      "peak_flow_veh_h": 2343.88,
+      "y_through": 0.09936506782945737,
+      "y_left": 0.042585029069767445,
+      "Y": 0.2839001937984496,
+      "lost_time_per_cycle_s": 22.883720930232556,
+      "cycle_s": 54.91634134625142,
+      "greens_s": [
+        13,
+        7,
+        13,
+        7
+      ]
+    }
+  },
+  "actuated": {
+    "min_green_s": 2,
+    "max_gap_s": 3.0,
+    "max_green_through_s": 60,
+    "max_green_left_s": 30
+  }
+}
