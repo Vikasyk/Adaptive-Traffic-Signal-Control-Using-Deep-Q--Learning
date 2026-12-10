@@ -1,0 +1,27 @@
+.vscode/settings.json
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+changes.txt
+debug/
+instructions.md
+
+# Keep the published checkpoint and its training record.
+/model/*
+!/model/run-01/
+/model/run-01/*/
+
+# Local configuration, builds, and simulation outputs.
+.env
+.env.*
+!.env.example
+/webapp/.webapp_pids.json
+/webapp/logs/
+/webapp/results/
+/webapp/frontend/node_modules/
+/webapp/frontend/dist/
+/paper/build/
+/paper/results/work/
+*.log
+!/model/run-01-train.log
